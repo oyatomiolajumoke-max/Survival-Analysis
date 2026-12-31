@@ -10,11 +10,12 @@ survival-analysis-r/
 ├── data/
 │   ├── heart.csv
 │   └── mortality.csv
-├── scripts/
-│   └── survival_analysis.R
-├── output/
+├──output/
 │   ├── table_2b_ties.csv
-│   └── table_3a_mortality_rates.csv
+│   └── table_3a_mortality_rates.csvreport/
+│   └── survival_analysis_report.pdf
 ├── report/
 │   └── survival_analysis_report.pdf
+├── scripts/
+│   └── survival_analysis.R
 └── README.md
