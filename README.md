@@ -1,4 +1,4 @@
-# Epidemiology-Survival-Analysis
+# Survival-Analysis
 Survival analysis in R covering Kaplan-Meier, Cox PH, tied event handling, and actuarial mortality rates.
 
 This repository contains the R script, datasets, exported tables, and final report for a survival analysis project covering non-parametric, semi-parametric, parametric, and actuarial methods.
